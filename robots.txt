@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://monirhossin1mi7sp-lgtm.github.io/POVA-GAMES-/sitemap.xml
