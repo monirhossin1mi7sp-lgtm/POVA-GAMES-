@@ -1,0 +1,10 @@
+{
+  "games": [
+    {
+      "title":CNG SIMULATOR DHAKA 
+      "description": "My first POVA GAMES creation",
+      "icon": "🎮",
+      "url": "./games/my-first-game/index.html"
+    }
+  ]
+}
