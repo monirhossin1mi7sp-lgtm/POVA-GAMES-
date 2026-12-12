@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="POVA GAMES — Play original browser games created by POVA GAMES.">
-<meta name="keywords" content="POVA GAMES, browser games, online games, HTML5 games">
-<meta name="author" content="POVA GAMES">
+<meta name="description" content="Unity Games — Play original browser games created by Unity Games.">
+<meta name="keywords" content="Unity Games, browser games, online games, HTML5 games">
+<meta name="author" content="Unity Games">
 <meta name="theme-color" content="#080b16">
-<meta property="og:title" content="POVA GAMES — Your Games. Your World.">
-<meta property="og:description" content="Discover and play original games made by POVA GAMES.">
+<meta property="og:title" content="Unity Games — Your Games. Your World.">
+<meta property="og:description" content="Discover and play original games made by Unity Games.">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://monirhossin1mi7sp-lgtm.github.io/POVA-GAMES-/">
-<title>POVA GAMES — Your Games. Your World.</title>
+<title>Unity Games — Your Games. Your World.</title>
 <style>
 :root{--bg:#080b16;--panel:#11182b;--text:#f5f7ff;--muted:#9aa8c5;--blue:#35c8ff;--purple:#8764ff;--line:#26324d}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#24316a 0,transparent 38%),radial-gradient(ellipse at 0 35%,#102d45 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -25,19 +25,19 @@ dialog{width:min(950px,94vw);height:min(720px,88vh);padding:0;border:1px solid #
 </style>
 </head>
 <body>
-<header><div class="nav"><div class="brand"><div class="mark">P</div> POVA GAMES</div><nav><a href="#games">Games</a><a href="#creator">Creator</a><a href="#about">About</a></nav></div></header>
+<header><div class="nav"><div class="brand"><div class="mark">U</div> UNITY GAMES</div><nav><a href="#games">Games</a><a href="#creator">Creator</a><a href="#about">About</a></nav></div></header>
 <main><div class="wrap">
-<section class="hero"><div><div class="eyebrow">Independent game studio</div><h1>YOUR GAMES.<br><span>YOUR WORLD.</span></h1><p class="lead">Welcome to POVA GAMES — the home of original games made by us. Discover our creations and jump straight into the action.</p><div class="actions"><a class="btn primary" href="#games">▶ Explore Games</a><a class="btn secondary" href="#about">About POVA</a></div></div><div class="hero-art"><div class="float f1">✦ ORIGINAL GAMES</div><div class="orbit"><div class="controller">🎮</div></div><div class="float f2">LEVEL UP • PLAY • REPEAT</div></div></section>
-<section id="games"><div class="section-head"><div><div class="eyebrow">The collection</div><h2>Our Games</h2><div class="sub">Only games created and published by POVA GAMES.</div></div></div><div class="toolbar"><input id="search" class="search" placeholder="Search our games..." aria-label="Search games"></div><div class="grid" id="gameGrid"><div class="empty">🎮<br><strong>Your first game is waiting here!</strong><br>Our original games will appear here when published.</div></div></section>
+<section class="hero"><div><div class="eyebrow">Independent game studio</div><h1>YOUR GAMES.<br><span>YOUR WORLD.</span></h1><p class="lead">Welcome to Unity Games — the home of original games made by us. Discover our creations and jump straight into the action.</p><div class="actions"><a class="btn primary" href="#games">▶ Explore Games</a><a class="btn secondary" href="#about">About Unity Games</a></div></div><div class="hero-art"><div class="float f1">✦ ORIGINAL GAMES</div><div class="orbit"><div class="controller">🎮</div></div><div class="float f2">LEVEL UP • PLAY • REPEAT</div></div></section>
+<section id="games"><div class="section-head"><div><div class="eyebrow">The collection</div><h2>Our Games</h2><div class="sub">Only games created and published by Unity Games.</div></div></div><div class="toolbar"><input id="search" class="search" placeholder="Search our games..." aria-label="Search games"></div><div class="grid" id="gameGrid"><div class="empty">🎮<br><strong>Your first game is waiting here!</strong><br>Our original games will appear here when published.</div></div></section>
 <section id="creator"><div class="creator"><div class="eyebrow">Creator studio</div><h2>Made a new game?</h2><p>To publish a game on this public website, add its HTML game folder to the repository under <code>games/your-game-name/</code>, then add an entry to <code>games.json</code>. See the README for the simple publishing steps. This keeps published games available to every visitor.</p></div></section>
-<section id="about"><div class="eyebrow">About us</div><h2>Built for players.</h2><p class="about">POVA GAMES is a home for original gaming experiences. Every game featured here is created and published by POVA GAMES.</p></section>
+<section id="about"><div class="eyebrow">About us</div><h2>Built for players.</h2><p class="about">POVA GAMES is a home for original gaming experiences. Every game featured here is created and published by Unity Games.</p></section>
 </div></main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> POVA GAMES. All rights reserved.</span><span>YOUR GAMES. YOUR WORLD.</span></div></footer>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Unity Games. All rights reserved.</span><span>YOUR GAMES. YOUR WORLD.</span></div></footer>
 <dialog id="player"><div class="player-head"><strong id="playerTitle">Now playing</strong><button id="closePlayer">✕ Close</button></div><iframe id="playerFrame" title="Game player" allow="fullscreen; gamepad" sandbox="allow-scripts allow-same-origin allow-forms allow-pointer-lock allow-popups"></iframe></dialog>
 <script>
 const grid=document.getElementById('gameGrid'),search=document.getElementById('search'),games=[];
 document.getElementById('year').textContent=new Date().getFullYear();
-function render(){const q=search.value.trim().toLowerCase();grid.replaceChildren();const shown=games.filter(g=>g.title.toLowerCase().includes(q));if(!shown.length){const empty=document.createElement('div');empty.className='empty';empty.innerHTML='🎮<br><strong>'+(games.length?'No games match your search.':'Your first game is waiting here!')+'</strong><br>'+(games.length?'Try another title.':'New POVA GAMES releases will be listed here.');grid.append(empty);return;}shown.forEach(g=>{const card=document.createElement('article');card.className='game';const cover=document.createElement('div');cover.className='cover';cover.textContent=g.icon||'🎮';const body=document.createElement('div');body.className='game-body';const title=document.createElement('h3');title.textContent=g.title;const desc=document.createElement('p');desc.textContent=g.description||'An original game by POVA GAMES.';const play=document.createElement('button');play.className='btn primary';play.textContent='▶ Play now';play.onclick=()=>openGame(g);body.append(title,desc,play);card.append(cover,body);grid.append(card);});}
+function render(){const q=search.value.trim().toLowerCase();grid.replaceChildren();const shown=games.filter(g=>g.title.toLowerCase().includes(q));if(!shown.length){const empty=document.createElement('div');empty.className='empty';empty.innerHTML='🎮<br><strong>'+(games.length?'No games match your search.':'Your first game is waiting here!')+'</strong><br>'+(games.length?'Try another title.':'New Unity Games releases will be listed here.');grid.append(empty);return;}shown.forEach(g=>{const card=document.createElement('article');card.className='game';const cover=document.createElement('div');cover.className='cover';cover.textContent=g.icon||'🎮';const body=document.createElement('div');body.className='game-body';const title=document.createElement('h3');title.textContent=g.title;const desc=document.createElement('p');desc.textContent=g.description||'An original game by Unity Games.';const play=document.createElement('button');play.className='btn primary';play.textContent='▶ Play now';play.onclick=()=>openGame(g);body.append(title,desc,play);card.append(cover,body);grid.append(card);});}
 function openGame(g){document.getElementById('playerTitle').textContent=g.title;document.getElementById('playerFrame').src=g.url;document.getElementById('player').showModal();}
 document.getElementById('closePlayer').onclick=()=>{document.getElementById('player').close();document.getElementById('playerFrame').src='about:blank';};
 search.addEventListener('input',render);
