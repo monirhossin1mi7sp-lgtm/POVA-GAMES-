@@ -1,3 +1,11 @@
 {
-  "games": []
+  "games": [
+    {
+      "id": "cng-simulator-dhaka",
+      "title": "CNG Simulator Dhaka",
+      "description": "ঢাকার রাস্তায় নিজের সিএনজি চালান—এখন Unity Games-এ সরাসরি খেলুন।",
+      "icon": "🛺",
+      "url": "./games/cng-simulator-dhaka/"
+    }
+  ]
 }
