@@ -5,7 +5,8 @@
       "title": "CNG Simulator Dhaka",
       "description": "ঢাকার রাস্তায় নিজের সিএনজি চালান—এখন Unity Games-এ সরাসরি খেলুন।",
       "icon": "🛺",
-      "url": "./games/cng-simulator-dhaka/"
+      "url": "./games/cng-simulator-dhaka/",
+      "cover": "./games/cng-simulator-dhaka/cover.jpg"
     }
   ]
 }
